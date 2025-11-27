@@ -1,0 +1,14 @@
+# Node
+node_modules/
+dist/
+.env
+.vscode/
+.DS_Store
+*.log
+
+# Vite cache
+node_modules/.vite
+
+# local env
+npm-debug.log*
+.yarn-integrity
